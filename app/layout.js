@@ -1,12 +1,14 @@
+import './globals.css';
+
 export const metadata = {
-  title: 'AI Tools for Freelancers | Early Access',
-  description: 'Get powerful AI tools designed specifically for freelancers. Join the waitlist for early access.',
+  title: 'LandingIQ | Build High-Converting Landing Pages',
+  description: 'Create stunning landing pages in minutes. No coding required.',
 }
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body style={{ margin: 0, background: '#000', color: '#fff', minHeight: '100vh' }}>{children}</body>
     </html>
   )
 }
